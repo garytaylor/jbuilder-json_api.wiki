@@ -9,4 +9,12 @@ This in turn will allow you to benefit from writing clients for your API in a ve
 
 Please visit one of the pages below to see how to use this gem in different circumstances.
 
+### Basic Usage
+
 [Simple Collections](Simple-Collection-Usage)
+[Simple Member](Simple-Member-Usage)
+[Tweaking The Output](Tweaking-The-Output)
+
+### Adding Links
+
+### Adding Associated Data
