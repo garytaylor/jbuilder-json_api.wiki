@@ -5,7 +5,7 @@ Given an active record scope called @products (can also be non active record - s
 ```ruby
 json.json_api_collection @products do
   json.array! @products do |product|
-    json.json_api_member product do
+    json.json_api_resource product do
       json.name product.name
       json.price product.price
     end
@@ -23,11 +23,11 @@ json.json_api_collection @products do
 end
 ```
 
-2. The inner block around the "member" to identify it as the member.
+2. The inner block around the "resource" to identify it as the resource.
 
 ```ruby
-json.json_api_member product do
-  <<generate your member data here>>
+json.json_api_resource product do
+  <<generate your resource data here>>
 end
 ```
 
