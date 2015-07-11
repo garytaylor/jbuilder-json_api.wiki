@@ -5,17 +5,29 @@ Given an active record scope called @products (can also be non active record - s
 ```ruby
 json.json_api_collection @products do
   json.array! @products do |product|
-    json.name product.name
-    json.price product.price
+    json.json_api_member product do
+      json.name product.name
+      json.price product.price
+    end
   end
 end
 ```
 
-The inner block is just standard jbuilder code, the only thing extra we have added here is the surrounding block :-
+The inner block is mostly just standard jbuilder code, the only things extra we have added here are:
+
+1. the surrounding block :-
 
 ```ruby
 json.json_api_collection @products do
   <<normal jbuilder code>>
+end
+```
+
+2. The inner block around the "member" to identify it as the member.
+
+```ruby
+json.json_api_member product do
+  <<generate your member data here>>
 end
 ```
 
