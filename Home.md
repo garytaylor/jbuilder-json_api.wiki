@@ -12,7 +12,9 @@ Please visit one of the pages below to see how to use this gem in different circ
 ### Basic Usage
 
 [Simple Collections](Simple-Collection-Usage)
+
 [Simple Member](Simple-Member-Usage)
+
 [Tweaking The Output](Tweaking-The-Output)
 
 ### Adding Links
