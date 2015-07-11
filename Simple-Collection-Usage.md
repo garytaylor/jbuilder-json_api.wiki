@@ -3,7 +3,7 @@
 Given an active record scope called @products (can also be non active record - see advanced section) which has name, price and slug (not visible) attributes :-
 
 ```ruby
-json.json_api_collection scope: @products do
+json.json_api_collection @products do
   json.array! @products do |product|
     json.name product.name
     json.price product.price
@@ -14,7 +14,7 @@ end
 The inner block is just standard jbuilder code, the only thing extra we have added here is the surrounding block :-
 
 ```ruby
-json.json_api_collection scope: @products do
+json.json_api_collection @products do
   <<normal jbuilder code>>
 end
 ```
@@ -29,6 +29,14 @@ This will output something like this :-
             "type": "products",
             "attributes": {
                 "name": "My Product",
+                "price": 5.99
+            }
+        },
+        {
+            "id": 2,
+            "type": "products",
+            "attributes": {
+                "name": "My Other Product",
                 "price": 5.99
             }
         }
