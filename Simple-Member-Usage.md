@@ -9,3 +9,30 @@ json.json_api_member @product do
 end
 ```
 
+The inner block is just standard jbuilder code, the only thing extra we have added here is the surrounding block :-
+
+```ruby
+json.json_api_member @product do
+  <<normal jbuilder code>>
+end
+```
+
+This will output something like this :-
+
+```json
+{
+    "data": {
+        "id": 1,
+        "type": "products",
+        "attributes": {
+            "name": "My Product",
+            "price": 5.99
+        }
+    },
+    "errors": [],
+    "meta": {}
+}
+
+```
+
+This is the json-api format at its simplest.  No links, no associated data etc....
