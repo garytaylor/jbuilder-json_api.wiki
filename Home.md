@@ -19,4 +19,10 @@ Please visit one of the pages below to see how to use this gem in different circ
 
 ### Adding Links
 
+[Adding Links To The Output](Adding-Links)
+
 ### Adding Associated Data
+
+[Adding Active Record Associations](Adding-Active-Record-Associations)
+
+
